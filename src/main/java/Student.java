@@ -4,11 +4,11 @@ public class Student {
     private String name;
 
     public Student(String name) {
-        // TODO
+        this.name = name;
     }
 
     public String getName() {
         // TODO
-        return "";
+        return name;
     }
 }
